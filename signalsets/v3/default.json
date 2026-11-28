@@ -182,7 +182,7 @@
   "signals": [
     {"id": "FOCUS_ABS_LATERAL_ACCEL", "path": "Control", "fmt": { "len": 16, "max": 1310.7, "div": 50, "unit": "gravity" }, "name": "Anti-lock brake lateral acceleration"}
   ]},
-{ "hdr": "7DF", "cmd": {"22": "1E1C"}, "freq": 5, "dbgfilter": { "to": 2007, "years": [2010, 2014, 2016, 2019], "from": 2022 },
+{ "hdr": "7DF", "cmd": {"22": "1E1C"}, "freq": 5, "dbgfilter": { "to": 2007, "years": [2010, 2014, 2019], "from": 2022 },
   "signals": [
     {"id": "FOCUS_TOT", "path": "Transmission", "fmt": { "len": 16, "max": 255, "div": 16, "unit": "celsius" }, "name": "Transmission oil temperature"}
   ]},
@@ -674,7 +674,7 @@
   "signals": [
     {"id": "FOCUS_CMD_GEN_DUTY", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 0.003052, "unit": "percent" }, "name": "Commanded generator duty"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1E12"}, "freq": 0.25, "dbgfilter": { "to": 2007, "years": [2010, 2014, 2016, 2019], "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1E12"}, "freq": 0.25, "dbgfilter": { "to": 2007, "years": [2010, 2014, 2019], "from": 2022 },
   "signals": [
     {"id": "FOCUS_GEAR", "path": "Transmission", "name": "Current gear", "description": "The automatic transmission gear.", "fmt": {"len": 8, "map": {
           "1":  { "description": "First gear",   "value": "1" },
@@ -690,11 +690,11 @@
         }}
     }
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1E16"}, "freq": 5, "dbgfilter": { "to": 2007, "years": [2010, 2014, 2016, 2019], "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1E16"}, "freq": 5, "dbgfilter": { "to": 2007, "years": [2010, 2014, 2019], "from": 2022 },
   "signals": [
     {"id": "FOCUS_AXLE_GEAR_RATIO_MEAS", "path": "Transmission", "fmt": { "len": 16, "max": 10, "div": 4096, "unit": "scalar" }, "name": "Axle gear ratio, measured"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1E19"}, "freq": 1, "dbgfilter": { "to": 2007, "years": [2010, 2014, 2016], "from": 2019 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1E19"}, "freq": 1, "dbgfilter": { "to": 2007, "years": [2010, 2014], "from": 2019 },
   "signals": [
     {"id": "FOCUS_PCM_CMD_TRANS_GEAR_RATIO", "path": "Transmission", "fmt": { "len": 16, "max": 16, "mul": 16, "div": 65535, "unit": "scalar" }, "name": "Gear ratio, commanded"}
   ]},
