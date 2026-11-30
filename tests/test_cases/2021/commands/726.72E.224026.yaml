@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     FOCUS_NORM_CUM_DCHG_BAT_OFF: 3.1
   response: 72E05624026001F
+- expected_values:
+    FOCUS_NORM_CUM_DCHG_BAT_OFF: 3.7
+  response: '72E056240260025'

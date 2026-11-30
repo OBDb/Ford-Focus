@@ -10,6 +10,9 @@ test_cases:
     FOCUS_VEH_BAT_B_V: 14.45
   response: 72E046241E8A9
 - expected_values:
+    FOCUS_VEH_BAT_B_V: 14.5
+  response: 72E046241E8AA
+- expected_values:
     FOCUS_VEH_BAT_B_V: 14.75
   response: 72E046241E8AF
 - expected_values:
