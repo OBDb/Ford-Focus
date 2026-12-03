@@ -4,5 +4,5 @@ test_cases:
     FOCUS_AAT_ALT: 20
   response: 7E80462057D78
 - expected_values:
-    FOCUS_AAT_ALT: 32
-  response: 7E80462057D90
+    FOCUS_AAT_ALT: 39
+  response: 7E80462057D9E

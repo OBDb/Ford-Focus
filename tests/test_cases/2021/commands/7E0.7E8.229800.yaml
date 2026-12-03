@@ -10,5 +10,5 @@ test_cases:
     FOCUS_AC_P_SENS_V: 1.49707
   response: 7E80562980005FD
 - expected_values:
-    FOCUS_AC_P_SENS_V: 2.00684
-  response: '7E8056298000807'
+    FOCUS_AC_P_SENS_V: 2.30469
+  response: '7E8056298000938'

@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     FOCUS_12V_AGE: 8928
   response: '72E056240270174'
+- expected_values:
+    FOCUS_12V_AGE: 9000
+  response: '72E056240270177'
