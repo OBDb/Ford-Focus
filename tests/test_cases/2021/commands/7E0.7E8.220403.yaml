@@ -7,8 +7,8 @@ test_cases:
     FOCUS_KS1_RAW: 255
   response: 7E80562040300FF
 - expected_values:
-    FOCUS_KS1_RAW: 258
-  response: '7E8056204030102'
+    FOCUS_KS1_RAW: 257
+  response: '7E8056204030101'
 - expected_values:
     FOCUS_KS1_RAW: 4999
   response: '7E8056204031387'

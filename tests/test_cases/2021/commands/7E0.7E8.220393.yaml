@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     FOCUS_AC_P: 153.15986
   response: '7E8056203930210'
+- expected_values:
+    FOCUS_AC_P: 236.12145
+  response: 7E805620393032E

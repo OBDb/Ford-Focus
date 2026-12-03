@@ -16,5 +16,8 @@ test_cases:
     FOCUS_ETC_TRIM_LRN: 0.13672
   response: '7E8056203380046'
 - expected_values:
+    FOCUS_ETC_TRIM_LRN: 0.14844
+  response: 7E805620338004C
+- expected_values:
     FOCUS_ETC_TRIM_LRN: 0.28125
   response: '7E8056203380090'

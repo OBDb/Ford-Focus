@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     FOCUS_BAT_QUIESCENT: 15
   response: 72E0562402507EE
+- expected_values:
+    FOCUS_BAT_QUIESCENT: 16
+  response: 72E0562402507F0
