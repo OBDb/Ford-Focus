@@ -4,11 +4,11 @@ test_cases:
     FOCUS_CMD_GEN_V: 10.5935
   response: 7E80562030454CC
 - expected_values:
-    FOCUS_CMD_GEN_V: 14.36623
-  response: 7E80562030472FF
+    FOCUS_CMD_GEN_V: 12.8671
+  response: 7E80562030466FF
 - expected_values:
-    FOCUS_CMD_GEN_V: 14.36672
-  response: '7E8056203047300'
+    FOCUS_CMD_GEN_V: 12.99251
+  response: '7E8056203046800'
 - expected_values:
     FOCUS_CMD_GEN_V: 14.91426
   response: '7E8056203047762'
