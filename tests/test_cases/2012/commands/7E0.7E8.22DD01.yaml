@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.22DD01
 test_cases:
 - expected_values:
+    FOCUS_ODO_7E0: 0
+  response: 7E80662DD01000000
+- expected_values:
+    FOCUS_ODO_7E0: 129828
+  response: 7E80662DD0101FB24
+- expected_values:
     FOCUS_ODO_7E0: 221136
   response: 7E80662DD01035FD0
 - expected_values:
