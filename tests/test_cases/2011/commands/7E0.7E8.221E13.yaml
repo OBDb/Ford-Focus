@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221E13
+test_cases:
+- expected_values:
+    FOCUS_ACT_TURBINE_SHFT_SPD: 0
+  response: 7E805621E130000
+- expected_values:
+    FOCUS_ACT_TURBINE_SHFT_SPD: 2047.5
+  response: 7E805621E131FFE
+- expected_values:
+    FOCUS_ACT_TURBINE_SHFT_SPD: 2049
+  response: 7E805621E132004
