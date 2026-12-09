@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221E1B
+test_cases:
+- expected_values:
+    FOCUS_ACT_OUTPUT_SHFT_SPD: 0
+  response: 7E805621E1B0000
+- expected_values:
+    FOCUS_ACT_OUTPUT_SHFT_SPD: 2431.75
+  response: 7E805621E1B25FF
+- expected_values:
+    FOCUS_ACT_OUTPUT_SHFT_SPD: 2817.75
+  response: 7E805621E1B2C07
