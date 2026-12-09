@@ -80,7 +80,7 @@
   "signals": [
     {"id": "FOCUS_VEH_BAT_CURRENT", "path": "Battery", "fmt": { "len": 8, "max": 128, "min": -127, "add": -127, "unit": "amps" }, "name": "Vehicle battery current"}
   ]},
-{ "hdr": "726", "rax": "72E", "cmd": {"22": "407E"}, "freq": 1, "dbgfilter": { "to": 2011, "from": 2019 },
+{ "hdr": "726", "rax": "72E", "cmd": {"22": "407E"}, "freq": 1, "filter": { "to": 2018, "from": 2026 }, "dbgfilter": { "to": 2011 },
   "signals": [
     {"id": "FOCUS_EXTERIOR_LIGHT_STATE", "path": "Lights", "name": "Exterior lighting state", "fmt": {"bix": 0, "len": 1, "map": {
           "0":   { "description": "0", "value": "0" },
@@ -123,11 +123,11 @@
   "signals": [
     {"id": "FOCUS_VEH_BAT_B_CURRENT", "path": "Battery", "fmt": { "len": 16, "max": 1023.96, "min": -1024, "div": 32, "sign": true, "unit": "amps" }, "name": "Vehicle battery B current"}
   ]},
-{ "hdr": "726", "rax": "72E", "cmd": {"22": "7151"}, "freq": 4, "dbgfilter": { "to": 2011, "from": 2019 },
+{ "hdr": "726", "rax": "72E", "cmd": {"22": "7151"}, "freq": 4, "filter": { "to": 2018, "from": 2026 }, "dbgfilter": { "to": 2011 },
   "signals": [
     {"id": "FOCUS_HIGHBEAM_STATUS", "path": "Lights", "fmt": { "len": 16, "max": 2, "unit": "offon" }, "name": "Highbeam Status"}
   ]},
-{ "hdr": "726", "rax": "72E", "cmd": {"22": "C150"}, "freq": 3, "dbgfilter": { "to": 2011, "from": 2019 },
+{ "hdr": "726", "rax": "72E", "cmd": {"22": "C150"}, "freq": 3, "filter": { "to": 2018, "from": 2026 }, "dbgfilter": { "to": 2011 },
   "signals": [
     {"id": "FOCUS_TRUNK_OPEN",          "path": "Doors", "fmt": {"bix": 11, "len": 1, "max": 1, "unit": "noyes" }, "name": "Trunk Ajar?"},
     {"id": "FOCUS_RRD_OPEN",            "path": "Doors", "fmt": {"bix": 12, "len": 1, "max": 1, "unit": "noyes" }, "name": "Rear Right Door Ajar?"},
@@ -135,11 +135,11 @@
     {"id": "FOCUS_DRIVER_DOOR_OPEN",    "path": "Doors", "fmt": {"bix": 16, "len": 1, "max": 1, "unit": "noyes" }, "name": "Driver Door Ajar"},
     {"id": "FOCUS_PASSENGER_DOOR_OPEN", "path": "Doors", "fmt": {"bix": 17, "len": 1, "max": 1, "unit": "noyes" }, "name": "Passenger Door Ajar?"}
   ]},
-{ "hdr": "726", "rax": "72E", "cmd": {"22": "C154"}, "freq": 3, "dbgfilter": { "to": 2011, "from": 2019 },
+{ "hdr": "726", "rax": "72E", "cmd": {"22": "C154"}, "freq": 3, "filter": { "to": 2018, "from": 2026 }, "dbgfilter": { "to": 2011 },
   "signals": [
     {"id": "FOCUS_HOOD_OPEN", "path": "Doors", "fmt": { "len": 1, "max": 1, "unit": "noyes" }, "name": "Hood Ajar?"}
   ]},
-{ "hdr": "726", "rax": "72E", "cmd": {"22": "C259"}, "freq": 2, "dbgfilter": { "to": 2011, "from": 2019 },
+{ "hdr": "726", "rax": "72E", "cmd": {"22": "C259"}, "freq": 2, "filter": { "to": 2018, "from": 2026 }, "dbgfilter": { "to": 2011 },
   "signals": [
     {"id": "FOCUS_CENTRAL_LOCK_STATUS", "path": "Doors", "name": "Lock Status", "fmt": {"len": 8, "map": {
           "0": { "description": "Unlocked", "value": "UNLOCKED" },
@@ -147,7 +147,7 @@
         }}
     }
   ]},
-{ "hdr": "726", "rax": "72E", "cmd": {"22": "DD01"}, "freq": 30, "dbgfilter": { "to": 2011, "from": 2019 },
+{ "hdr": "726", "rax": "72E", "cmd": {"22": "DD01"}, "freq": 30, "filter": { "to": 2018, "from": 2026 }, "dbgfilter": { "to": 2011 },
   "signals": [
     {"id": "FOCUS_ODO", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer (Instrument panel)", "suggestedMetric": "odometer"}
   ]},
@@ -199,7 +199,7 @@
   "signals": [
     {"id": "FOCUS_LAT_G", "path": "Movement", "fmt": { "len": 16, "max": 1, "min": -1, "div": 50, "sign": true, "unit": "scalar" }, "name": "Lateral acceleration"}
   ]},
-{ "hdr": "760", "rax": "768", "cmd": {"22": "3201"}, "freq": 0.25, "dbgfilter": { "to": 2005, "years": [2007, 2008, 2010], "from": 2012 },
+{ "hdr": "760", "rax": "768", "cmd": {"22": "3201"}, "freq": 0.25, "filter": { "to": 2011, "from": 2018 }, "dbgfilter": { "to": 2005, "years": [2007, 2008, 2010] },
   "signals": [
     {"id": "FOCUS_STEER_ANGLE", "path": "Control", "fmt": { "len": 8, "max": 790, "min": -790, "mul": 6.25, "sign": true, "unit": "degrees" }, "name": "Steering wheel angle", "description": "Positive is rotated to the left, negative is rotated to the right."}
   ]},
@@ -284,7 +284,7 @@
   "signals": [
     {"id": "FOCUS_ACC_POS", "path": "Engine", "fmt": { "len": 8, "max": 100, "div": 2, "unit": "percent" }, "name": "Accelerator position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0334"}, "freq": 5, "dbgfilter": { "to": 2007, "years": [2010, 2012, 2013, 2014, 2015, 2016, 2017, 2019, 2023] },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0334"}, "freq": 5, "filter": { "to": 2011, "from": 2018 }, "dbgfilter": { "to": 2007, "years": [2010, 2019, 2023] },
   "signals": [
     {"id": "FOCUS_PCM_CYL_HEAD_T_CORR", "path": "Engine", "fmt": { "len": 16, "max": 511, "min": -512, "div": 64, "sign": true, "unit": "celsius" }, "name": "Cylinder head temperature"}
   ]},
