@@ -19,7 +19,7 @@ test_cases:
     FOCUS_TYRE_T: -40
   response: |-
     72E100C62280B375F47
-    72E2192037A00463300
+    72E2192037000462900
 - expected_values:
     FOCUS_TYRE_T: -40
   response: |-
