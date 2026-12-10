@@ -1,0 +1,23 @@
+command_id: 760.768.222034
+test_cases:
+- expected_values:
+    FOCUS_BRK_HYD_KPA: 0
+  response: '768056220340000'
+- expected_values:
+    FOCUS_BRK_HYD_KPA: 2231.1
+  response: '768056220340043'
+- expected_values:
+    FOCUS_BRK_HYD_KPA: 2530.8
+  response: 76805622034004C
+- expected_values:
+    FOCUS_BRK_HYD_KPA: 2630.7
+  response: 76805622034004F
+- expected_values:
+    FOCUS_BRK_HYD_KPA: 2697.3
+  response: '768056220340051'
+- expected_values:
+    FOCUS_BRK_HYD_KPA: 2763.9
+  response: '768056220340053'
+- expected_values:
+    FOCUS_BRK_HYD_KPA: 2897.1
+  response: '768056220340057'

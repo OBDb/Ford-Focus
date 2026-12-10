@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22033D
+test_cases:
+- expected_values:
+    FOCUS_MASS_AIRFLOW_SENS: 0
+  response: 7E80562033D0000
+- expected_values:
+    FOCUS_MASS_AIRFLOW_SENS: 2044.75
+  response: 7E80562033D1FF3
+- expected_values:
+    FOCUS_MASS_AIRFLOW_SENS: 4975
+  response: 7E80562033D4DBC

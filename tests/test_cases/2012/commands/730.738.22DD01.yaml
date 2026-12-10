@@ -1,0 +1,29 @@
+command_id: 730.738.22DD01
+test_cases:
+- expected_values:
+    FOCUS_ODO_PSCM: 129846
+  response: 7380662DD0101FB36
+- expected_values:
+    FOCUS_ODO_PSCM: 129847
+  response: 7380662DD0101FB37
+- expected_values:
+    FOCUS_ODO_PSCM: 129848
+  response: 7380662DD0101FB38
+- expected_values:
+    FOCUS_ODO_PSCM: 129849
+  response: 7380662DD0101FB39
+- expected_values:
+    FOCUS_ODO_PSCM: 129850
+  response: 7380662DD0101FB3A
+- expected_values:
+    FOCUS_ODO_PSCM: 129852
+  response: 7380662DD0101FB3C
+- expected_values:
+    FOCUS_ODO_PSCM: 129853
+  response: 7380662DD0101FB3D
+- expected_values:
+    FOCUS_ODO_PSCM: 129854
+  response: 7380662DD0101FB3E
+- expected_values:
+    FOCUS_ODO_PSCM: 129855
+  response: 7380662DD0101FB3F
