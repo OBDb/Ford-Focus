@@ -4,11 +4,11 @@ test_cases:
     FOCUS_APP1_V: 0.8252
   response: 7E805620914034D
 - expected_values:
-    FOCUS_APP1_V: 1.00586
-  response: '7E8056209140406'
+    FOCUS_APP1_V: 1.25
+  response: '7E8056209140500'
 - expected_values:
-    FOCUS_APP1_V: 1.23047
-  response: 7E80562091404EC
+    FOCUS_APP1_V: 2.07031
+  response: '7E8056209140848'
 - expected_values:
-    FOCUS_APP1_V: 1.55762
-  response: 7E805620914063B
+    FOCUS_APP1_V: 2.24121
+  response: 7E80562091408F7

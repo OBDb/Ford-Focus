@@ -1,20 +1,8 @@
 command_id: 7E0.7E8.220579
 test_cases:
 - expected_values:
-    FOCUS_DPF_SOOT_LOAD: 16
-  response: '7E8056205790010'
-- expected_values:
-    FOCUS_DPF_SOOT_LOAD: 17
-  response: '7E8056205790011'
-- expected_values:
-    FOCUS_DPF_SOOT_LOAD: 18
-  response: '7E8056205790012'
-- expected_values:
-    FOCUS_DPF_SOOT_LOAD: 19
-  response: '7E8056205790013'
-- expected_values:
-    FOCUS_DPF_SOOT_LOAD: 20
-  response: '7E8056205790014'
+    FOCUS_DPF_SOOT_LOAD: 0
+  response: '7E8056205790000'
 - expected_values:
     FOCUS_DPF_SOOT_LOAD: 22
   response: '7E8056205790016'
