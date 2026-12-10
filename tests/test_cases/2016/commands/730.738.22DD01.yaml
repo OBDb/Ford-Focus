@@ -4,5 +4,8 @@ test_cases:
     FOCUS_ODO_PSCM: 170217
   response: 7380662DD010298E9
 - expected_values:
-    FOCUS_ODO_PSCM: 170234
-  response: 7380662DD010298FA
+    FOCUS_ODO_PSCM: 170239
+  response: 7380662DD010298FF
+- expected_values:
+    FOCUS_ODO_PSCM: 170240
+  response: 7380662DD01029900

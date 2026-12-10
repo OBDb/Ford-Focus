@@ -11,15 +11,25 @@ test_cases:
     72E100C62280B375F46
     72E2197036100462F00
 - expected_values:
-    FOCUS_TYRE_T: 16
+    FOCUS_TYRE_T: -40
   response: |-
     72E100C62280B375F46
-    72E2197037038067100
+    72E2197037000464700
 - expected_values:
     FOCUS_TYRE_T: -40
   response: |-
     72E100C62280B375F47
     72E2192037000462900
+- expected_values:
+    FOCUS_TYRE_T: -40
+  response: |-
+    72E100C62280B375F47
+    72E2192038900464000
+- expected_values:
+    FOCUS_TYRE_T: 23
+  response: |-
+    72E100C62280B375F47
+    72E2192039D3F46BD00
 - expected_values:
     FOCUS_TYRE_T: -40
   response: |-
@@ -31,22 +41,27 @@ test_cases:
     72E100C62280B375F4D
     72E21D203703946F400
 - expected_values:
-    FOCUS_TYRE_T: 20
+    FOCUS_TYRE_T: 24
   response: |-
     72E100C62280B375F4D
-    72E21D2037A3C06B900
+    72E21D203894006C000
+- expected_values:
+    FOCUS_TYRE_T: 24
+  response: |-
+    72E100C62280B375F4D
+    72E21D2038940460000
+- expected_values:
+    FOCUS_TYRE_T: 27
+  response: |-
+    72E100C62280B375F4D
+    72E21D2038E43460400
 - expected_values:
     FOCUS_TYRE_T: -40
   response: |-
     72E100C62280B375F82
     72E218D038400466200
 - expected_values:
-    FOCUS_TYRE_T: -40
+    FOCUS_TYRE_T: 20
   response: |-
     72E100C62280B375F82
-    72E218D039800467E00
-- expected_values:
-    FOCUS_TYRE_T: 16
-  response: |-
-    72E100C62280B375F82
-    72E218D039D3846EC00
+    72E218D03B13C06B400

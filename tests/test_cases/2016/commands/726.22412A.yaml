@@ -1,8 +1,8 @@
 command_id: 726.22412A
 test_cases:
 - expected_values:
-    FOCUS_DRIVER_WINDOW: 921
-  response: 72E0562412A0399
+    FOCUS_DRIVER_WINDOW: 770
+  response: 72E0562412A0302
 - expected_values:
     FOCUS_DRIVER_WINDOW: 922
   response: 72E0562412A039A
