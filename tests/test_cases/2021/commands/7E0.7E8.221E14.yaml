@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221E14
+test_cases:
+- expected_values:
+    FOCUS_ACT_TQ_CONV_SLIP: 0
+  response: 7E805621E140000
+- expected_values:
+    FOCUS_ACT_TQ_CONV_SLIP: -64.75
+  response: 7E805621E14FEFD
+- expected_values:
+    FOCUS_ACT_TQ_CONV_SLIP: -57.75
+  response: 7E805621E14FF19
