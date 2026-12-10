@@ -4,5 +4,5 @@ test_cases:
     FOCUS_12V_V: 12.05
   response: 72E0462402A79
 - expected_values:
-    FOCUS_12V_V: 14.5
-  response: 72E0462402AAA
+    FOCUS_12V_V: 14.75
+  response: 72E0462402AAF

@@ -1,0 +1,26 @@
+command_id: 726.22412A
+test_cases:
+- expected_values:
+    FOCUS_DRIVER_WINDOW: 248
+  response: 72E0562412A00F8
+- expected_values:
+    FOCUS_DRIVER_WINDOW: 250
+  response: 72E0562412A00FA
+- expected_values:
+    FOCUS_DRIVER_WINDOW: 251
+  response: 72E0562412A00FB
+- expected_values:
+    FOCUS_DRIVER_WINDOW: 252
+  response: 72E0562412A00FC
+- expected_values:
+    FOCUS_DRIVER_WINDOW: 255
+  response: 72E0562412A00FF
+- expected_values:
+    FOCUS_DRIVER_WINDOW: 266
+  response: 72E0562412A010A
+- expected_values:
+    FOCUS_DRIVER_WINDOW: 268
+  response: 72E0562412A010C
+- expected_values:
+    FOCUS_DRIVER_WINDOW: 662
+  response: 72E0562412A0296

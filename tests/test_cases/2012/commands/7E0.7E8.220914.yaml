@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220914
+test_cases:
+- expected_values:
+    FOCUS_APP1_V: 0.75977
+  response: 7E805620914030A
+- expected_values:
+    FOCUS_APP1_V: 0.98633
+  response: 7E80562091403F2
+- expected_values:
+    FOCUS_APP1_V: 1.00391
+  response: '7E8056209140404'
+- expected_values:
+    FOCUS_APP1_V: 1.77344
+  response: '7E8056209140718'
