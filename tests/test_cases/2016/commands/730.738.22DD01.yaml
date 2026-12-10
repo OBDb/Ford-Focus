@@ -1,0 +1,8 @@
+command_id: 730.738.22DD01
+test_cases:
+- expected_values:
+    FOCUS_ODO_PSCM: 170217
+  response: 7380662DD010298E9
+- expected_values:
+    FOCUS_ODO_PSCM: 170233
+  response: 7380662DD010298F9
