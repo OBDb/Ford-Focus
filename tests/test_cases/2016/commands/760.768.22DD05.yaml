@@ -1,0 +1,11 @@
+command_id: 760.768.22DD05
+test_cases:
+- expected_values:
+    FOCUS_OUTDOOR_T_BCM: 10
+  response: 7680462DD0532
+- expected_values:
+    FOCUS_OUTDOOR_T_BCM: 11
+  response: 7680462DD0533
+- expected_values:
+    FOCUS_OUTDOOR_T_BCM: 215
+  response: 7680462DD05FF
