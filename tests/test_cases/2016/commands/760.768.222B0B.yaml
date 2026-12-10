@@ -4,8 +4,8 @@ test_cases:
     FOCUS_YAW_RATE_SIG: 0
   response: 76805622B0B0000
 - expected_values:
-    FOCUS_YAW_RATE_SIG: -3
-  response: 76805622B0BFFF1
+    FOCUS_YAW_RATE_SIG: -38.8
+  response: 76805622B0BFF3E
 - expected_values:
     FOCUS_YAW_RATE_SIG: -0.2
   response: 76805622B0BFFFF

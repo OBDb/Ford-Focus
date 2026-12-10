@@ -4,3 +4,7 @@ test_cases:
     FOCUS_GLOW_PLUG_CMD_STAT: -4
     FOCUS_LOW_OIL_P_SWITCH: 0
   response: '7E80762041600000000'
+- expected_values:
+    FOCUS_GLOW_PLUG_CMD_STAT: -4
+    FOCUS_LOW_OIL_P_SWITCH: 1
+  response: '7E80762041600000200'
