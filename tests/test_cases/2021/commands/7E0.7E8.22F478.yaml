@@ -1,9 +1,9 @@
 command_id: 7E0.7E8.22F478
 test_cases:
 - expected_values:
-    FOCUS_EGT_B1: -13
+    FOCUS_EGT_B1: -13.9
   response: |-
-    7E8100C62F478010EEC
+    7E8100C62F478010578
     7E82100000000000000
 - expected_values:
     FOCUS_EGT_B1: -12.9
@@ -16,7 +16,7 @@ test_cases:
     7E8100C62F4780112FB
     7E82100000000000000
 - expected_values:
-    FOCUS_EGT_B1: -12.5
+    FOCUS_EGT_B1: -12.2
   response: |-
-    7E8100C62F47801131C
+    7E8100C62F478011610
     7E82100000000000000
