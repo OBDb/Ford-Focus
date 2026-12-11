@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22038F
 test_cases:
 - expected_values:
-    FOCUS_ECT: 50.01562
-  response: 7E80562038F0C81
+    FOCUS_ECT: 47.17188
+  response: 7E80562038F0BCB
 - expected_values:
     FOCUS_ECT: 91.96875
   response: 7E80562038F16FE
@@ -10,5 +10,5 @@ test_cases:
     FOCUS_ECT: 92.01562
   response: 7E80562038F1701
 - expected_values:
-    FOCUS_ECT: 96.1875
-  response: 7E80562038F180C
+    FOCUS_ECT: 96.09375
+  response: 7E80562038F1806
