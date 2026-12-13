@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22098D
+test_cases:
+- expected_values:
+    FOCUS_CYL_4_FUEL_BALANCE: 0
+  response: 7E80762098D00000000
+- expected_values:
+    FOCUS_CYL_4_FUEL_BALANCE: 0.11776
+  response: 7E80762098D00003AE1
+- expected_values:
+    FOCUS_CYL_4_FUEL_BALANCE: 0.14336
+  response: 7E80762098D000047AE
+- expected_values:
+    FOCUS_CYL_4_FUEL_BALANCE: -0.04096
+  response: 7E80762098DFFFFEB85

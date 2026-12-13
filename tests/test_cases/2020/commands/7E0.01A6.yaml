@@ -16,5 +16,5 @@ test_cases:
     ODO: 162176
   response: 7E80641A60018BF00
 - expected_values:
-    ODO: 163392
-  response: 7E80641A60018EE80
+    ODO: 163658.5
+  response: 7E80641A60018F8E9

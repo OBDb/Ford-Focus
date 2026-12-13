@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22D113
+test_cases:
+- expected_values:
+    FOCUS_ALTERNATOR_CURRENT: 0
+  response: 7E80562D1130000

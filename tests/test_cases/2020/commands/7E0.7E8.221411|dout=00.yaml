@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221411|dout=00
+test_cases:
+- expected_values:
+    FOCUS_VOLUME_FUEL_DES: 0
+  response: '7E8056214110000'
+- expected_values:
+    FOCUS_VOLUME_FUEL_DES: 5.125
+  response: '7E8056214110052'
+- expected_values:
+    FOCUS_VOLUME_FUEL_DES: 9.0625
+  response: '7E8056214110091'
+- expected_values:
+    FOCUS_VOLUME_FUEL_DES: 9.75
+  response: 7E805621411009C

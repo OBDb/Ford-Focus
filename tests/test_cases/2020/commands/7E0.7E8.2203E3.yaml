@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2203E3
+test_cases:
+- expected_values:
+    FOCUS_PF_DIFF_P_FEEDBACK_V: 0.92815
+  response: 7E8056203E303B6
+- expected_values:
+    FOCUS_PF_DIFF_P_FEEDBACK_V: 0.96234
+  response: 7E8056203E303D9
+- expected_values:
+    FOCUS_PF_DIFF_P_FEEDBACK_V: 0.96723
+  response: 7E8056203E303DE
+- expected_values:
+    FOCUS_PF_DIFF_P_FEEDBACK_V: 0.98677
+  response: 7E8056203E303F2

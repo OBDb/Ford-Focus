@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22DD05
+test_cases:
+- expected_values:
+    FOCUS_EXT_TEMP: 0
+  response: 7E80462DD0528
