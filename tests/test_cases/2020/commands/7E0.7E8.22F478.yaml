@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22F478
+test_cases:
+- expected_values:
+    FOCUS_EGT_B1: 37.8
+  response: |-
+    7E8100C62F478030A06
+    7E8210BD8289D289D00
+- expected_values:
+    FOCUS_EGT_B1: 37.8
+  response: |-
+    7E8100C62F478030A08
+    7E8210BDA288E288E00
+- expected_values:
+    FOCUS_EGT_B1: 37.8
+  response: |-
+    7E8100C62F478030A0B
+    7E8210BDA24B824B800
+- expected_values:
+    FOCUS_EGT_B1: 37.8
+  response: |-
+    7E8100C62F478030A2C
+    7E8210E4E277B277B00
+- expected_values:
+    FOCUS_EGT_B1: 37.8
+  response: |-
+    7E8100C62F478030A5B
+    7E8210FBE2850285000
+- expected_values:
+    FOCUS_EGT_B1: 37.8
+  response: |-
+    7E8100C62F478030A76
+    7E8210C512850285000

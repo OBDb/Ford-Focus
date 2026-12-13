@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220429
+test_cases:
+- expected_values:
+    FOCUS_FUEL_T_7E0: 10.0625
+  response: '7E8056204290284'
+- expected_values:
+    FOCUS_FUEL_T_7E0: 10.17188
+  response: 7E805620429028B
+- expected_values:
+    FOCUS_FUEL_T_7E0: 10.26562
+  response: '7E8056204290291'
+- expected_values:
+    FOCUS_FUEL_T_7E0: 10.76562
+  response: 7E80562042902B1

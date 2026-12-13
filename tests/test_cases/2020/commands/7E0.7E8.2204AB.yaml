@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2204AB
+test_cases:
+- expected_values:
+    FOCUS_CYL_2_FUEL_QTY: 0
+  response: 7E8076204AB00000000
+- expected_values:
+    FOCUS_CYL_2_FUEL_QTY: 4.82304
+  response: 7E8076204AB00096B85
+- expected_values:
+    FOCUS_CYL_2_FUEL_QTY: 5.03808
+  response: 7E8076204AB0009D70A
+- expected_values:
+    FOCUS_CYL_2_FUEL_QTY: 8.02816
+  response: 7E8076204AB000FAE14

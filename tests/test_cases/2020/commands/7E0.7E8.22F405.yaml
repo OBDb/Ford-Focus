@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F405
+test_cases:
+- expected_values:
+    FOCUS_CYL_HEAD_T_7E0_2: 67
+  response: 7E80462F4056B
+- expected_values:
+    FOCUS_CYL_HEAD_T_7E0_2: 68
+  response: 7E80462F4056C
+- expected_values:
+    FOCUS_CYL_HEAD_T_7E0_2: 69
+  response: 7E80462F4056D
