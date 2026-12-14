@@ -1,8 +1,8 @@
 command_id: 726.72E.222815
 test_cases:
 - expected_values:
-    FOCUS_TP_RRO: 18.7
-  response: '72E056228150176'
+    FOCUS_TP_RRO: 17.7
+  response: '72E056228150162'
 - expected_values:
     FOCUS_TP_RRO: 25.6
   response: '72E056228150200'
