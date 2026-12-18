@@ -1,11 +1,14 @@
 command_id: 7DF.221E1C
 test_cases:
 - expected_values:
-    FOCUS_TOT: 8.625
-  response: 7E805621E1C008A
+    FOCUS_TOT: 6.75
+  response: 7E805621E1C006C
 - expected_values:
     FOCUS_TOT: 31.875
   response: 7E805621E1C01FE
+- expected_values:
+    FOCUS_TOT: 32
+  response: 7E805621E1C0200
 - expected_values:
     FOCUS_TOT: 48
   response: 7E805621E1C0300
