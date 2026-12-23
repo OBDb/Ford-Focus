@@ -7,5 +7,5 @@ test_cases:
     FOCUS_RPM: 1599.75
   response: 7E80562F40C18FF
 - expected_values:
-    FOCUS_RPM: 4186
-  response: 7E80562F40C4168
+    FOCUS_RPM: 4549
+  response: 7E80562F40C4714
