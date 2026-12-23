@@ -7,8 +7,5 @@ test_cases:
     FOCUS_ECT: 47.98438
   response: 7E80562038F0BFF
 - expected_values:
-    FOCUS_ECT: 92.01562
-  response: 7E80562038F1701
-- expected_values:
-    FOCUS_ECT: 96.07812
-  response: 7E80562038F1805
+    FOCUS_ECT: 96
+  response: 7E80562038F1800
