@@ -4,8 +4,8 @@ test_cases:
     FOCUS_DIST_DTC_CLR: 112
   response: 7E80562F4310070
 - expected_values:
-    FOCUS_DIST_DTC_CLR: 1771
-  response: 7E80562F43106EB
+    FOCUS_DIST_DTC_CLR: 1775
+  response: 7E80562F43106EF
 - expected_values:
     FOCUS_DIST_DTC_CLR: 47883
   response: 7E80562F431BB0B
