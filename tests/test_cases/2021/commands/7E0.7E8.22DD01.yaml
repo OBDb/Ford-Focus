@@ -10,5 +10,5 @@ test_cases:
     FOCUS_ODO_7E0: 34057
   response: 7E80662DD01008509
 - expected_values:
-    FOCUS_ODO_7E0: 34230
-  response: 7E80662DD010085B6
+    FOCUS_ODO_7E0: 34244
+  response: 7E80662DD010085C4
