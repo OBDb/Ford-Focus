@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     FOCUS_DRIVER_WINDOW: 662
   response: 72E0562412A0296
+- expected_values:
+    FOCUS_DRIVER_WINDOW: 883
+  response: 72E0562412A0373
