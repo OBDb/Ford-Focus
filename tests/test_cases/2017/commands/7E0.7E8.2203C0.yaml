@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     FOCUS_MIS_MON_STAT: 0
   response: 7E8046203C03F
+- expected_values:
+    FOCUS_MIS_MON_STAT: 1
+  response: 7E8046203C0BE

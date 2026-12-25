@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     FOCUS_STEER_SHFT_TQ: -0.3
   response: 7380462330C7C
+- expected_values:
+    FOCUS_STEER_SHFT_TQ: 0.8
+  response: 7380462330C87
