@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     FOCUS_BCM_STEER_ANG_ACT: -1
   response: 768056233021E6E
+- expected_values:
+    FOCUS_BCM_STEER_ANG_ACT: 2.9
+  response: '768056233021E95'
