@@ -1,0 +1,7 @@
+command_id: 726.72E.22280B
+test_cases:
+- expected_values:
+    FOCUS_TYRE_T: 12
+  response: |-
+    72E100C62280B45F562
+    72E2120024934067B00
