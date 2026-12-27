@@ -1008,7 +1008,7 @@
   "signals": [
     {"id": "FOCUS_ALTERNATOR_CURRENT", "path": "Engine", "fmt": { "len": 16, "max": 3276, "div": 20, "unit": "amps" }, "name": "Alternator current output"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D137"}, "freq": 3600, "dbgfilter": { "to": 2010, "years": [2013, 2014, 2015, 2017, 2018, 2019], "from": 2021 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D137"}, "freq": 3600, "dbgfilter": { "to": 2010, "years": [2013, 2014, 2015, 2018, 2019], "from": 2021 },
   "signals": [
     {"id": "FOCUS_DTC_CNT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "DTC counter"}
   ]},
@@ -1024,7 +1024,7 @@
   "signals": [
     {"id": "FOCUS_ENG_LOAD_PCT", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Engine load", "suggestedMetric": "engineLoad"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F405"}, "freq": 5, "dbgfilter": { "to": 2010, "years": [2013, 2014, 2015, 2017, 2018, 2019], "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F405"}, "freq": 5, "dbgfilter": { "to": 2010, "years": [2013, 2014, 2015, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "FOCUS_CYL_HEAD_T_7E0_2", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Cylinder head temperature"}
   ]},
@@ -1084,7 +1084,7 @@
   "signals": [
     {"id": "FOCUS_ENG_LOAD_ACT", "path": "Engine", "fmt": { "len": 16, "max": 25700, "mul": 100, "div": 255, "unit": "percent" }, "name": "Engine load, actual"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F446"}, "freq": 5, "dbgfilter": { "to": 2010, "years": [2013, 2014, 2015, 2017, 2018, 2019], "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F446"}, "freq": 5, "dbgfilter": { "to": 2010, "years": [2013, 2014, 2015, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "FOCUS_AAT_7E0", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Ambient air temperature"}
   ]},

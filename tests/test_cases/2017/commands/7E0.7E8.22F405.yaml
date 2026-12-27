@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22F405
+test_cases:
+- expected_values:
+    FOCUS_CYL_HEAD_T_7E0_2: 32
+  response: 7E80462F40548
+- expected_values:
+    FOCUS_CYL_HEAD_T_7E0_2: 79
+  response: 7E80462F40577
+- expected_values:
+    FOCUS_CYL_HEAD_T_7E0_2: 80
+  response: 7E80462F40578
+- expected_values:
+    FOCUS_CYL_HEAD_T_7E0_2: 81
+  response: 7E80462F40579
+- expected_values:
+    FOCUS_CYL_HEAD_T_7E0_2: 84
+  response: 7E80462F4057C
+- expected_values:
+    FOCUS_CYL_HEAD_T_7E0_2: 86
+  response: 7E80462F4057E
+- expected_values:
+    FOCUS_CYL_HEAD_T_7E0_2: 88
+  response: 7E80462F40580
+- expected_values:
+    FOCUS_CYL_HEAD_T_7E0_2: 89
+  response: 7E80462F40581
+- expected_values:
+    FOCUS_CYL_HEAD_T_7E0_2: 91
+  response: 7E80462F40583
