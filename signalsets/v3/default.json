@@ -537,6 +537,10 @@
   "signals": [
     {"id": "FOCUS_CALC_SOOT_OIL", "path": "Engine", "fmt": {"bix": 7, "len": 1, "max": 8, "mul": 8, "unit": "offon" }, "name": "Calculated soot in oil"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "050B"}, "freq": 30,
+  "signals": [
+    {"id": "FOCUS_22050B_RAW", "path": "ECU", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Raw reply 22050B, bytes 1–2"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "051C"}, "freq": 5, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "FOCUS_CHG_AIR_T", "path": "Battery", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Charge air temperature"}
