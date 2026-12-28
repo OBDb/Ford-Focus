@@ -581,6 +581,10 @@
   "signals": [
     {"id": "FOCUS_LPFP_SENS_V", "path": "Engine", "fmt": { "len": 16, "max": 5, "div": 1024, "sign": true, "unit": "volts" }, "name": "Fuel pressure sensor voltage, low"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0551"}, "freq": 1,
+  "signals": [
+    {"id": "FOCUS_FUEL_RAIL_P_0551", "path": "Fuel", "fmt": { "len": 16, "max": 655350, "mul": 10, "unit": "kilopascal" }, "name": "Fuel rail pressure"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "055D"}, "freq": 5,
   "signals": [
     {"id": "FOCUS_EGR_COOLER_OUTLET_T", "path": "Engine", "fmt": { "len": 16, "max": 1022, "min": -1022, "mul": 39, "div": 1250, "sign": true, "unit": "celsius" }, "name": "Exhaust gas recirculation cooler outlet temperature"}
@@ -592,6 +596,10 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0579"}, "freq": 1, "dbgfilter": { "to": 2019, "from": 2022 },
   "signals": [
     {"id": "FOCUS_DPF_SOOT_LOAD", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "percent" }, "name": "Diesel particulate filter soot load, variant 2"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "057B"}, "freq": 5,
+  "signals": [
+    {"id": "FOCUS_DPF_SOOT_MODEL", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "percent" }, "name": "Modeled particulate filter soot load"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "057D"}, "freq": 5, "filter": { "from": 2011 }, "dbgfilter": { "to": 2011, "years": [2014, 2019, 2023] },
   "signals": [
