@@ -10,5 +10,23 @@ test_cases:
     FOCUS_TOT: 56.8125
   response: 7E905621E1C038D
 - expected_values:
+    FOCUS_TOT: 57.25
+  response: 7E905621E1C0394
+- expected_values:
+    FOCUS_TOT: 57.4375
+  response: 7E905621E1C0397
+- expected_values:
     FOCUS_TOT: 58.1875
   response: 7E905621E1C03A3
+- expected_values:
+    FOCUS_TOT: 58.875
+  response: 7E905621E1C03AE
+- expected_values:
+    FOCUS_TOT: 59.6875
+  response: 7E905621E1C03BB
+- expected_values:
+    FOCUS_TOT: 60.5625
+  response: 7E905621E1C03C9
+- expected_values:
+    FOCUS_TOT: 61.75
+  response: 7E905621E1C03DC
