@@ -7,14 +7,14 @@ test_cases:
     ODO: 151164.2
   response: 7E80641A6001710DA
 - expected_values:
-    ODO: 159410
-  response: 7E80641A6001852F4
-- expected_values:
-    ODO: 159410.9
-  response: 7E80641A6001852FD
-- expected_values:
     ODO: 162176
   response: 7E80641A60018BF00
 - expected_values:
     ODO: 163658.5
   response: 7E80641A60018F8E9
+- expected_values:
+    ODO: 164504.9
+  response: 7E80641A6001919F9
+- expected_values:
+    ODO: 164505.4
+  response: 7E80641A6001919FE
