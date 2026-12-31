@@ -4,6 +4,9 @@ test_cases:
     FOCUS_AAT_7E0: -40
   response: 7E80462F44600
 - expected_values:
+    FOCUS_AAT_7E0: 0
+  response: 7E80462F44628
+- expected_values:
     FOCUS_AAT_7E0: 10
   response: 7E80462F44632
 - expected_values:

@@ -10,5 +10,8 @@ test_cases:
     FOCUS_OAR: -0.3714
   response: 7E8056203E8E83B
 - expected_values:
+    FOCUS_OAR: -0.2627
+  response: 7E8056203E8EF30
+- expected_values:
     FOCUS_OAR: -0.11981
   response: 7E8056203E8F855
