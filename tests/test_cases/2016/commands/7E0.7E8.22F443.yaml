@@ -4,8 +4,8 @@ test_cases:
     FOCUS_ENG_LOAD_ACT: 0
   response: 7E80562F4430000
 - expected_values:
-    FOCUS_ENG_LOAD_ACT: 84.31373
-  response: 7E80562F44300D7
+    FOCUS_ENG_LOAD_ACT: 89.80392
+  response: 7E80562F44300E5
 - expected_values:
     FOCUS_ENG_LOAD_ACT: 144.70588
   response: 7E80562F4430171

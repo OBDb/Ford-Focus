@@ -4,5 +4,5 @@ test_cases:
     FOCUS_12V_SOC: 14
   response: 72E046240280E
 - expected_values:
-    FOCUS_12V_SOC: 83
-  response: '72E0462402853'
+    FOCUS_12V_SOC: 84
+  response: '72E0462402854'
