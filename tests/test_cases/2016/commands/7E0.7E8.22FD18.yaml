@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     FOCUS_AC_P_7E0: 0
   response: 7E80762FD18001DC811
+- expected_values:
+    FOCUS_AC_P_7E0: 0
+  response: 7E80762FD1800295AD7

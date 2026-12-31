@@ -7,5 +7,5 @@ test_cases:
     FOCUS_CL_LC: -0.02771
   response: 7E8056203BDFF1D
 - expected_values:
-    FOCUS_CL_LC: -0.00134
-  response: 7E8056203BDFFF5
+    FOCUS_CL_LC: -0.00098
+  response: 7E8056203BDFFF8

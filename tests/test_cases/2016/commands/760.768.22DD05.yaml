@@ -4,6 +4,9 @@ test_cases:
     FOCUS_OUTDOOR_T_BCM: -40
   response: 7680462DD0500
 - expected_values:
+    FOCUS_OUTDOOR_T_BCM: 3
+  response: 7680462DD052B
+- expected_values:
     FOCUS_OUTDOOR_T_BCM: 10
   response: 7680462DD0532
 - expected_values:

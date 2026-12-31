@@ -19,5 +19,8 @@ test_cases:
     FOCUS_WARMUP_CLR: 24
   response: 7E80462F43018
 - expected_values:
+    FOCUS_WARMUP_CLR: 119
+  response: 7E80462F43077
+- expected_values:
     FOCUS_WARMUP_CLR: 255
   response: 7E80462F430FF
